@@ -2,7 +2,7 @@
 
  📌 Project Overview
 An end-to-end data analysis project investigating what makes a Google Play Store 
-app successful — covering data cleaning, exploratory data analysis, 
+app successful, covering data cleaning, exploratory data analysis, 
 machine learning modelling and an interactive Power BI dashboard.
 
 ❓ Business Problem
